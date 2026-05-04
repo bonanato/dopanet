@@ -1,0 +1,11 @@
+{
+  "accuracy_delta": -0.020000000000000018,
+  "in_memory_selected_epoch_index": 2,
+  "in_memory_selected_evaluation_accuracy": 0.67,
+  "in_memory_vote_weight_max": 1.9500000000000008,
+  "in_memory_vote_weight_min": 0.0,
+  "nats_selected_epoch_index": 2,
+  "nats_selected_evaluation_accuracy": 0.65,
+  "nats_vote_weight_max": 1.05,
+  "nats_vote_weight_min": 0.0
+}

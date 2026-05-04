@@ -1,0 +1,2 @@
+run_count,mvp_mean,mvp_sd,mvp_median,mvp_min,mvp_max,v2_mean,v2_sd,v2_median,v2_min,v2_max,mean_delta_v2_minus_mvp,sd_delta_v2_minus_mvp,median_delta_v2_minus_mvp,min_delta_v2_minus_mvp,max_delta_v2_minus_mvp,paired_t_statistic,paired_p_value
+10,0.752000,0.097502,0.785000,0.590000,0.860000,0.788000,0.063034,0.790000,0.670000,0.860000,0.036000,0.112270,0.045000,-0.130000,0.180000,1.014006,0.337063

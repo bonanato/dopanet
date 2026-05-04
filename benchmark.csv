@@ -1,0 +1,2 @@
+transport,shard_count,seed,epochs,max_iterations,elapsed_seconds,total_samples,total_spikes,spikes_per_second,selected_evaluation_accuracy,selected_epoch_index
+in-memory,2,0,2,10,5.008177625000826,20,6700,1337.8119750692538,0.67,1

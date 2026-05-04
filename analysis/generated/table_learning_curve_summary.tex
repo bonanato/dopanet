@@ -1,0 +1,11 @@
+\begin{tabular}{lllllllll}
+\toprule
+model & final_budget & final_budget_accuracy_mean & aulc_mean & best_budget & class_0_accuracy_at_final_budget & class_1_accuracy_at_final_budget & time_to_0.75_accuracy & time_to_0.80_accuracy \\
+\midrule
+dope_confidence & 200 & 0.663 & 0.592 & 60 & 0.733 & 0.593 &  &  \\
+dope_mvp & 200 & 0.643 & 0.625 & 60 & 0.940 & 0.347 & 0.159 &  \\
+dummy & 200 & 0.500 & 0.475 & 20 & 1.000 & 0.000 &  &  \\
+mlp_incremental & 200 & 0.853 & 0.810 & 20 & 0.887 & 0.820 & 0.020 & 0.020 \\
+sgd_logreg & 200 & 0.903 & 0.804 & 200 & 0.853 & 0.953 & 0.014 & 0.014 \\
+\bottomrule
+\end{tabular}

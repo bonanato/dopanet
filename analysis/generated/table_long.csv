@@ -1,0 +1,13 @@
+method,seed,overall_accuracy,class_0_accuracy,class_1_accuracy,selected_epoch,regime_label
+DopaNet V2 global confidence,0,0.68,0.98,0.38,1.0,long
+DopaNet V2 global confidence,1,0.84,0.72,0.96,2.0,long
+DopaNet V2 global confidence,2,0.63,0.98,0.28,3.0,long
+Dummy majority,0,0.5,1.0,0.0,,long
+Dummy majority,1,0.5,1.0,0.0,,long
+Dummy majority,2,0.5,1.0,0.0,,long
+Logistic regression,0,0.92,0.92,0.92,,long
+Logistic regression,1,0.91,0.88,0.94,,long
+Logistic regression,2,0.94,0.96,0.92,,long
+MLP classifier,0,0.89,0.9,0.88,,long
+MLP classifier,1,0.94,0.96,0.92,,long
+MLP classifier,2,0.94,0.96,0.92,,long

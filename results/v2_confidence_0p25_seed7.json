@@ -1,0 +1,101 @@
+{
+  "correct_predictions": 28,
+  "epoch_metrics": {
+    "best_epoch_index": 0,
+    "best_evaluation_accuracy": 0.72,
+    "confidence_reward_mode": "margin",
+    "confidence_strength": 0.25,
+    "epochs": [
+      {
+        "correct_predictions": 9,
+        "epoch_index": 0,
+        "evaluation_accuracy": 0.72,
+        "evaluation_per_class_accuracy": {
+          "0": 0.82,
+          "1": 0.62
+        },
+        "total_reward_events": 40,
+        "total_samples": 20,
+        "total_spikes": 1793,
+        "training_accuracy": 0.45
+      },
+      {
+        "correct_predictions": 8,
+        "epoch_index": 1,
+        "evaluation_accuracy": 0.42,
+        "evaluation_per_class_accuracy": {
+          "0": 0.54,
+          "1": 0.3
+        },
+        "total_reward_events": 40,
+        "total_samples": 20,
+        "total_spikes": 1357,
+        "training_accuracy": 0.4
+      },
+      {
+        "correct_predictions": 11,
+        "epoch_index": 2,
+        "evaluation_accuracy": 0.67,
+        "evaluation_per_class_accuracy": {
+          "0": 0.96,
+          "1": 0.38
+        },
+        "total_reward_events": 40,
+        "total_samples": 20,
+        "total_spikes": 1403,
+        "training_accuracy": 0.55
+      }
+    ],
+    "selected_epoch_index": 0,
+    "selected_evaluation_accuracy": 0.72,
+    "selected_model": "best",
+    "stop_reason": null,
+    "stopped_early": false
+  },
+  "epochs": 3,
+  "eval_class_counts": {
+    "0": 50,
+    "1": 50
+  },
+  "eval_samples": 100,
+  "evaluation_accuracy": 0.72,
+  "evaluation_confusion_matrix": {
+    "0": {
+      "0": 41,
+      "1": 9,
+      "None": 0
+    },
+    "1": {
+      "0": 19,
+      "1": 31,
+      "None": 0
+    }
+  },
+  "evaluation_per_class_accuracy": {
+    "0": 0.82,
+    "1": 0.62
+  },
+  "evaluation_per_class_counts": {
+    "0": {
+      "correct": 41,
+      "total": 50
+    },
+    "1": {
+      "correct": 31,
+      "total": 50
+    }
+  },
+  "max_iterations": 20,
+  "seed": 7,
+  "total_reward_events": 120,
+  "total_samples": 60,
+  "total_spikes": 4553,
+  "train_class_counts": {
+    "0": 100,
+    "1": 100
+  },
+  "train_samples": 200,
+  "transport": "in-memory",
+  "vote_weight_max": 0.9116883116883117,
+  "vote_weight_min": 0.0
+}

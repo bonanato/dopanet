@@ -1,0 +1,6 @@
+transport,patch_size,stride,shard_count,learning_rate,vote_threshold,max_weight,seed,epochs,model_selection,patience,train_samples,eval_samples,total_samples,correct_predictions,evaluation_accuracy,selected_epoch_index,selected_evaluation_accuracy,final_training_accuracy,class_0_accuracy,class_1_accuracy
+in-memory,4,2,2,0.2,1.0,1.5,0,3,best,,200,100,60,38,0.72,1,0.72,0.6,0.48,0.96
+in-memory,4,2,2,0.2,1.0,1.5,1,3,best,,200,100,60,35,0.76,2,0.76,0.45,0.66,0.86
+in-memory,4,2,2,0.2,1.0,1.5,2,3,best,,200,100,60,42,0.79,0,0.79,0.65,0.92,0.66
+in-memory,4,2,2,0.2,1.0,1.5,3,3,best,,200,100,60,35,0.55,2,0.55,0.6,0.86,0.24
+in-memory,4,2,2,0.2,1.0,1.5,4,3,best,,200,100,60,29,0.49,1,0.49,0.35,0.0,0.98

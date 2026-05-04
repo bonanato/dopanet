@@ -1,0 +1,67 @@
+{
+  "correct_predictions": 16,
+  "epoch_metrics": [
+    {
+      "correct_predictions": 9,
+      "epoch_index": 0,
+      "total_reward_events": 20,
+      "total_samples": 10,
+      "total_spikes": 3014,
+      "training_accuracy": 0.9
+    },
+    {
+      "correct_predictions": 7,
+      "epoch_index": 1,
+      "total_reward_events": 20,
+      "total_samples": 10,
+      "total_spikes": 3686,
+      "training_accuracy": 0.7
+    }
+  ],
+  "epochs": 2,
+  "eval_class_counts": {
+    "0": 50,
+    "1": 50
+  },
+  "eval_samples": 100,
+  "evaluation_accuracy": 0.67,
+  "evaluation_confusion_matrix": {
+    "0": {
+      "0": 18,
+      "1": 32,
+      "None": 0
+    },
+    "1": {
+      "0": 1,
+      "1": 49,
+      "None": 0
+    }
+  },
+  "evaluation_per_class_accuracy": {
+    "0": 0.36,
+    "1": 0.98
+  },
+  "evaluation_per_class_counts": {
+    "0": {
+      "correct": 18,
+      "total": 50
+    },
+    "1": {
+      "correct": 49,
+      "total": 50
+    }
+  },
+  "max_iterations": 10,
+  "seed": 0,
+  "total_reward_events": 40,
+  "total_samples": 20,
+  "total_spikes": 6700,
+  "train_class_counts": {
+    "0": 100,
+    "1": 100
+  },
+  "train_samples": 200,
+  "transport": "in-memory",
+  "vote_weight_max": 2.0500000000000007,
+  "vote_weight_min": 0.15
+}

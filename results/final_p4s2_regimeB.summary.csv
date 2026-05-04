@@ -1,0 +1,2 @@
+patch_size,stride,learning_rate,epochs,run_count,vote_threshold,max_weight,mean_evaluation_accuracy,min_evaluation_accuracy,max_evaluation_accuracy,mean_selected_evaluation_accuracy,min_selected_evaluation_accuracy,max_selected_evaluation_accuracy,mean_final_training_accuracy,mean_class_0_accuracy,mean_class_1_accuracy
+4,2,0.2,3,5,0.8,3.0,0.6859999999999999,0.53,0.82,0.6859999999999999,0.53,0.82,0.5900000000000001,0.6599999999999999,0.712

@@ -1,0 +1,23 @@
+method,seed,overall_accuracy,class_0_accuracy,class_1_accuracy,selected_epoch,regime_label
+DopaNet MVP baseline,0,0.8,0.98,0.62,2.0,short
+DopaNet MVP baseline,1,0.79,0.64,0.94,1.0,short
+DopaNet MVP baseline,2,0.89,0.86,0.92,2.0,short
+DopaNet V2 global confidence,0,0.85,0.76,0.94,2.0,short
+DopaNet V2 global confidence,1,0.86,0.76,0.96,1.0,short
+DopaNet V2 global confidence,2,0.86,0.8,0.92,1.0,short
+DopaNet V2 global confidence,3,0.77,0.54,1.0,0.0,short
+DopaNet V2 global confidence,4,0.78,0.8,0.76,2.0,short
+DopaNet V2 global confidence,5,0.67,0.98,0.36,1.0,short
+DopaNet V2 global confidence,6,0.82,0.92,0.72,2.0,short
+DopaNet V2 global confidence,7,0.72,0.82,0.62,0.0,short
+DopaNet V2 global confidence,8,0.8,0.96,0.64,2.0,short
+DopaNet V2 global confidence,9,0.75,0.56,0.94,2.0,short
+Dummy majority,0,0.5,1.0,0.0,,short
+Dummy majority,1,0.5,1.0,0.0,,short
+Dummy majority,2,0.5,1.0,0.0,,short
+Logistic regression,0,0.92,0.92,0.92,,short
+Logistic regression,1,0.91,0.88,0.94,,short
+Logistic regression,2,0.94,0.96,0.92,,short
+MLP classifier,0,0.89,0.9,0.88,,short
+MLP classifier,1,0.94,0.96,0.92,,short
+MLP classifier,2,0.94,0.96,0.92,,short
