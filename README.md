@@ -43,6 +43,7 @@ Key documents in `docs/`:
 - [docs/architecture.md](docs/architecture.md): runtime structure, event model, learning rule, and retained configurations.
 - [docs/reproducibility.md](docs/reproducibility.md): commands for the retained result lines and supporting artefacts.
 - [docs/results-index.md](docs/results-index.md): manifest of committed result artefacts grouped by role.
+- [Bonanato_DopaNet_2026_dissertation.pdf](Bonanato_DopaNet_2026_dissertation.pdf): DopaNet Dissertation.
 
 For methodology and interpretation, see the dissertation.
 
